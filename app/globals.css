@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+
+	--font-primary: "Inter", sans-serif;
+    
+	/* Primary (#3FAFFF) */
+	--color-primary-50:  #FFF4EC;
+	--color-primary-100: #FFE4D1;
+	--color-primary-200: #FFC4A3;
+	--color-primary-300: #FFA175;
+	--color-primary-400: #FF7D47;
+	--color-primary-500: #F96927; /* main */
+	--color-primary-600: #DB561F;
+	--color-primary-700: #B04319;
+	--color-primary-800: #863213;
+	--color-primary-900: #5C220D;
+	--color-primary-950: #3B1508;
+}
+
+@utility icon-white {
+  filter: invert(99%) sepia(62%) saturate(2%) hue-rotate(206deg) brightness(103%) contrast(100%);
+}
+
+@utility icon-gray-500 {
+  filter: invert(43%) sepia(14%) saturate(711%) hue-rotate(176deg) brightness(100%) contrast(84%);
+}
+
+@utility icon-primary-500 {
+  filter: invert(49%) sepia(99%) saturate(1979%) hue-rotate(344deg) brightness(99%) contrast(98%);
+}
+
+.account-box {
+	@apply w-full flex flex-col items-center justify-center sm:p-10 p-5 rounded-xl border border-white bg-white/20 backdrop-blur-3xl shadow;
+}

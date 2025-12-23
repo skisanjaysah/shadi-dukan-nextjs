@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import "tailwindcss";
+
+body {
+  @apply md:pl-64 bg-white duration-500;
+	.toggle-menu {
+		@apply duration-500 ;
+	}
+  aside {
+    @apply max-md:-left-52 duration-500;
+  }
+  &.iscollapsed {
+    @apply md:pl-[60px];
+		
+		.toggle-menu {
+			@apply duration-500 max-md:translate-x-50 flex-none;
+		}
+    aside {
+		@apply md:w-16 px-3 left-0;
+		nav {
+			a {
+				@apply md:size-10 md:justify-center;
+				.nav-text {
+						@apply md:hidden text-nowrap;
+				}
+			}
+		}
+    }
+  }
+}
